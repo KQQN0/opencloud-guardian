@@ -1,0 +1,27 @@
+{
+  "name": "opencloud-guardian",
+  "version": "1.0.0",
+  "description": "Cookie-free, rate-limit guarded Roblox Open Cloud v2 SDK with adaptive 429 retry queue for cloud VDS deployments.",
+  "type": "module",
+  "main": "./src/index.js",
+  "scripts": {
+    "test": "node --test ./test/*.test.js"
+  },
+  "keywords": [
+    "roblox",
+    "open-cloud",
+    "noblox-alternative",
+    "rate-limit",
+    "sdk",
+    "nodejs"
+  ],
+  "author": "Kaan Yılmaz <https://github.com/KQQN0>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KQQN0/opencloud-guardian.git"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  }
+}
